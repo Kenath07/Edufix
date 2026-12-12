@@ -1,0 +1,2 @@
+# Put TLS files here on the server: fullchain.pem and privkey.pem
+# (Never commit real certificates or keys.)
