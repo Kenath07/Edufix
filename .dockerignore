@@ -1,0 +1,10 @@
+target/
+uploads/
+docs/
+.idea/
+.cloud-attachments/
+.freebuff/
+*.png
+*.log
+.env
+.git
